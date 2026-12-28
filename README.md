@@ -21,5 +21,5 @@ IT professional and aspiring data analyst based in Ghana 🇬🇭, building data
 Build practical data and AI solutions, and use them to contribute to Ghana's development.
 
 ## Let's connect
-- 📧 your.email@example.com
-- 💼 LinkedIn: your-link-here
+- 📧 Email: josephdonkor90@yahoo.com
+- 💼 LinkedIn: Joseph Owusu Donkor
