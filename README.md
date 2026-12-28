@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Joseph 👋
 
-<!--
-**jyodonkor97/jyodonkor97** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT professional and aspiring data analyst based in Ghana 🇬🇭, building data and AI tools that solve real problems.
 
-Here are some ideas to get you started:
+## About me
+- 💼 Senior IT Officer and Partner at Firmunity Innovex Enterprise
+- 🎓 IT background from KNUST, with technical qualifications from City and Guilds of London Institute
+- 📊 Pursuing a Master's in Analytics at Northeastern University (Roux Institute)
+- 🎨 Graphic designer who cares about clean, usable interfaces
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+- Python for data analysis (pandas, visualization)
+- Django for web development
+- Machine learning with scikit-learn
+
+## What I'm building
+- 🌐 Django web apps that put data and models in people's hands
+- 📈 Data analysis projects using Ghanaian datasets
+
+## Goals
+Build practical data and AI solutions, and use them to contribute to Ghana's development.
+
+## Let's connect
+- 📧 your.email@example.com
+- 💼 LinkedIn: your-link-here
